@@ -1,2 +1,1 @@
-alias antlr4='java -Xmx500M -cp "/usr/local/lib/antlr-4.9.3-complete.jar:$CLASSPATH" org.antlr.v4.Tool'
-antlr4 Simples.g4 -package br.ufma.ecp.parser -o ./src/main/java/br/ufma/ecp/parser/
+Exemplo do tradutor simples do livro do Dragão (Aho et al.), expandido e feito com ANTLR: as ações semânticas da gramática traduzem expressões, `let` e `print` para uma linguagem de pilha (push, pop, add, sub, print) no estilo da VM do nand2tetris.
