@@ -1,1 +1,0 @@
-Exemplo do tradutor simples do livro do Dragão (Aho et al.), expandido e feito com ANTLR: as ações semânticas da gramática traduzem expressões, `let` e `print` para uma linguagem de pilha (push, pop, add, sub, print) no estilo da VM do nand2tetris.
